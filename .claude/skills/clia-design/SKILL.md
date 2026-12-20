@@ -5,7 +5,7 @@ description: Design rules for canadalawarabic.ca (Canada Law in Arabic Foundatio
 
 # CLIA website design rules
 
-These rules come first. Where another design skill disagrees, follow this one.
+These rules come first. Where another design skill disagrees, follow this one. Use `impeccable` (craft-floor, polish, audit) and `ui-ux-pro-max` (UX checklist) for mechanics only: their law-firm suggestions (navy and gold, serif display, credential badges, metric animations) do not apply, because CLIA is not a law firm. Kinbridge uses navy, ivory and brass; CLIA must not.
 
 ## Who the site is for
 
@@ -41,8 +41,7 @@ These rules come first. Where another design skill disagrees, follow this one.
 | `--band` | #F3F2F8 | alternate section background | ink 15.0 |
 | `--tint` | #E7E5F5 | term chips, hover | ink 13.5 |
 | `--notice` | #FBF4E2 | legal notice box only | ink 15.2 |
-| `--wheat` | #C99A2E | thin rules and markers only, never text |
-| `--wheat-ink` | #7A5A12 | small labels if needed | 6.4 (AA) |
+| `--accent` | #2F7D6D | prairie teal: thin rules, list markers, the bracket rule; never body text | 5.2 |
 
 - Body text must reach AAA (7:1). UI text at least AA.
 - Indigo comes from the logo. The logo's red stays inside the logo; do not use it in the UI.
@@ -70,5 +69,7 @@ Gradients, neon colours, blobs, glassmorphism, bouncy or entrance animations, st
 
 - Plain static HTML and one `style.css`. No framework, no build step, no JS except the existing Google Analytics snippet and click tracking.
 - Keep URLs, titles, meta descriptions, canonical tags, Open Graph tags and JSON-LD.
-- Visible keyboard focus, skip link, `prefers-reduced-motion` respected, responsive to 360px.
+- Visible keyboard focus, skip link, `prefers-reduced-motion` respected, responsive to 360px, checked at 375, 768, 1024 and 1440.
+- Touch targets at least 44px (nav, buttons, footer links). Colour transitions 150ms ease-out at most; no other motion.
+- No side bars on boxes (one-sided borders). Series and topic lists are rows (Arabic column, English column), not identical card grids.
 - Change design, not facts: never edit legal content, dates, numbers or names while restyling.
