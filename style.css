@@ -2,7 +2,7 @@
 :root{
   --ink:#1D1B33;--ink-2:#45435E;--indigo:#34307E;--indigo-dark:#26235E;
   --paper:#FFFFFF;--band:#F3F2F8;--tint:#E7E5F5;--line:#D9D7E6;
-  --notice:#FBF4E2;--notice-line:#E8D7A8;--accent:#2F7D6D;
+  --notice:#FBF4E2;--foot-bg:#1D1B33;--foot-text:#E4E2F0;--foot-muted:#C9C7DD;--foot-line:#3A3852;--notice-line:#E8D7A8;--accent:#2F7D6D;
   --ar-body:"IBM Plex Sans Arabic","IBM Plex Sans",system-ui,sans-serif;
   --ar-head:"Noto Naskh Arabic","IBM Plex Sans Arabic",serif;
   --en:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -147,7 +147,7 @@ h3{font-size:1.3rem;margin-block-end:.3rem}
 .next .btn{margin-block-start:1rem}
 
 /* Footer */
-.foot{background:var(--ink);color:#E4E2F0;padding-block:3rem 2rem;font-size:1rem;line-height:1.75}
+.foot{background:var(--foot-bg);color:var(--foot-text);padding-block:3rem 2rem;font-size:1rem;line-height:1.75}
 .foot a{color:#fff}
 .foot a:hover{color:#fff;text-decoration-thickness:2px}
 .foot h2{color:#fff;font-size:1.2rem;margin-block-end:.5rem}
@@ -155,10 +155,9 @@ h3{font-size:1.3rem;margin-block-end:.3rem}
 .foot ul{list-style:none;padding:0}
 .foot li a{display:inline-block;padding-block:.35rem}
 .foot .social li{line-height:1.9}
-.foot .social span{font-size:.88rem;color:#C9C7DD;margin-inline-start:.4rem}
-.foot .base span{display:block}
+.foot .social span{font-size:.88rem;color:var(--foot-muted);margin-inline-start:.4rem}
 .foot [lang="en"]{font-size:.95rem}
-.foot .base{border-block-start:1px solid #3A3852;margin-block-start:2.5rem;padding-block-start:1.25rem;font-size:.92rem;color:#C9C7DD}
+.foot .base{border-block-start:1px solid var(--foot-line);margin-block-start:2.5rem;padding-block-start:1.25rem;font-size:.92rem;color:var(--foot-muted)}
 
 @media (max-width:700px){
   body{font-size:1.125rem}
@@ -217,3 +216,12 @@ h3{font-size:1.3rem;margin-block-end:.3rem}
 .units li{padding-block:.7rem}
 .units .unit-ar{color:var(--ink);font-size:1.1rem}
 .series.units [lang="en"] p.unit-en{color:var(--ink);font-weight:400}
+
+/* Utility spacing that replaced inline styles */
+.more{margin-block-start:1.5rem}
+.social-row{display:flex;gap:1.25rem;flex-wrap:wrap}
+.terms-title{margin-block-start:2rem}
+.entry-reels{grid-column:1/-1}
+.fact-note{margin-block-start:1rem}
+.foot li a [lang="en"]{font-size:.85rem;color:var(--foot-muted);margin-inline-start:.3rem}
+.foot .base span{display:inline;margin-inline-start:.75rem}
