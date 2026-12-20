@@ -5,7 +5,7 @@ description: Design rules for canadalawarabic.ca (Canada Law in Arabic Foundatio
 
 # CLIA website design rules
 
-These rules come first. Where another design skill disagrees, follow this one. Use `impeccable` (craft-floor, polish, audit) and `ui-ux-pro-max` (UX checklist) for mechanics only: their law-firm suggestions (navy and gold, serif display, credential badges, metric animations) do not apply, because CLIA is not a law firm. Kinbridge uses navy, ivory and brass; CLIA must not.
+These rules come first. Where another design skill disagrees, follow this one. Use `impeccable` (craft-floor, polish, audit) and `ui-ux-pro-max` (UX checklist) for mechanics only: their law-firm suggestions (navy and gold, serif display, credential badges, metric animations) do not apply, because CLIA is not a law firm.
 
 ## Who the site is for
 
@@ -31,7 +31,7 @@ These rules come first. Where another design skill disagrees, follow this one. U
 - Arabic body at least 18px (site uses 19px), line-height 1.8 or more. English body 17px, line-height 1.65.
 - Reading width about 40rem for prose. Sentence case. No all-caps labels, no letter-spaced eyebrows.
 
-## Colour (own palette, not Kinbridge)
+## Colour
 
 | Token | Hex | Use | Contrast on white |
 |---|---|---|---|
