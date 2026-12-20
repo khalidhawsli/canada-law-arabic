@@ -20,6 +20,8 @@ These rules come first. Where another design skill disagrees, follow this one. U
 - Use logical CSS only: `margin-inline-start`, `padding-inline`, `inset-inline-start`, `border-inline-start`, `text-align: start`. Never `left`/`right` for layout.
 - Mirror directional icons in RTL (chevrons, arrows). Use the `.chev` SVG; it flips with `:dir(rtl)`.
 - English blocks get `lang="en" dir="ltr"` on their container so they read LTR with the Latin font.
+- Arabic and English sit face to face, not one under the other: `.pair` puts Arabic in the right column and English in the left, and stacks them (Arabic first) below 760px. Lists that match line for line (series, curriculum units) are rows: Arabic cell | English cell.
+- Every button, menu item and link with a chevron carries both languages: Arabic label first, English label beside it (`btn()`, `.nav-en`, `.go-en`).
 - Legal terms appear in Arabic with the English term beside or beneath them, as on our reels: use `<span class="term"><span>عربي</span> <span lang="en" dir="ltr">English term</span></span>` or the `.terms` list.
 - Bilingual rule from the reels: Arabic carries the explanation, English carries the legal terms. Do not machine-translate legal content; if Arabic text for a section does not exist yet, keep the English section and flag it.
 
